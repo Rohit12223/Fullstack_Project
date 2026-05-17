@@ -165,7 +165,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-* Your Name
+** J.Rohit Venkata Manikanta **
 * LinkedIn: https://linkedin.com/in/your-profile
 
 ---
