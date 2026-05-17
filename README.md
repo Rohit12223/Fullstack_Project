@@ -58,8 +58,8 @@ course-management-system/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/course-management-system.git
-cd course-management-system
+git clone https://github.com/Rohit12223/Fullstack_Project.git
+cd Fullstack_Project
 ```
 
 ---
@@ -166,6 +166,5 @@ This project is licensed under the MIT License.
 ## 👨‍💻 Author
 
 ** J.Rohit Venkata Manikanta **
-* LinkedIn: https://linkedin.com/in/your-profile
-
+* LinkedIn: https://www.linkedin.com/in/rohit-venkata-manikanta-jannu-a576a9379
 ---
